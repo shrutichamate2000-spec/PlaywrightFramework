@@ -1,0 +1,6 @@
+{
+  "standard": { "username": "standard_user", "canLogin": true },
+  "problem": { "username": "problem_user", "canLogin": true },
+  "performance": { "username": "performance_glitch_user", "canLogin": true },
+  "lockedOut": { "username": "locked_out_user", "canLogin": false }
+}

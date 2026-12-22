@@ -1,0 +1,2 @@
+2026-12-22 09:03:51 ℹ [INFO] Starting Price High to low sorting verification
+2026-12-22 09:03:51 ℹ [INFO] Verified High to low price sorting: 49.99, 29.99, 15.99, 15.99, 9.99, 7.99

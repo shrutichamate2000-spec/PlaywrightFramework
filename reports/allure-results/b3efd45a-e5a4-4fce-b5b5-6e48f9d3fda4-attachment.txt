@@ -1,0 +1,5 @@
+2026-12-22 09:04:29 ℹ [INFO] Open login page url() {
+        return this._mainFrame.url();
+      }
+2026-12-22 09:04:29 ℹ [INFO] Submitted credential for users: standard_user
+2026-12-22 09:04:29 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html

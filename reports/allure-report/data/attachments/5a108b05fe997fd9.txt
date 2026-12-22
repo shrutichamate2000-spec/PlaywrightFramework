@@ -1,0 +1,4 @@
+2026-12-22 09:03:25 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 09:03:25 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 09:03:26 ℹ [INFO] Opened the shopping cart
+2026-12-22 09:03:26 ℹ [INFO] Verified Number of added item in cart badge

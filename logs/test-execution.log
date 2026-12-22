@@ -1,0 +1,957 @@
+2026-12-16 15:20:59 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-16 15:21:00 ℹ [INFO] Filled field: locator('#password')
+2026-12-16 15:21:00 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-16 15:21:01 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-16 15:21:01 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-16 15:21:01 ℹ [INFO] Filled field: locator('#password')
+2026-12-16 15:21:01 ℹ [INFO] Filled field: locator('#password')
+2026-12-16 15:21:01 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-16 15:21:01 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-16 15:21:02 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-16 15:21:02 ℹ [INFO] Filled field: locator('#password')
+2026-12-16 15:21:02 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-16 15:21:02 ℹ [INFO] Filled field: locator('#password')
+2026-12-16 15:21:02 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-16 15:21:02 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-16 15:21:02 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-16 15:21:02 ℹ [INFO] Filled field: locator('#password')
+2026-12-16 15:21:03 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-17 16:19:18 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-17 16:19:22 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-17 16:19:31 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-17 16:25:20 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-17 16:25:24 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-17 16:25:30 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-17 19:14:49 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-17 19:14:50 ℹ [INFO] Submitted Invalid credentials
+2026-12-17 19:16:54 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-17 19:16:55 ℹ [INFO] Submitted Invalid credentials
+2026-12-17 19:19:31 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-17 19:19:32 ℹ [INFO] Submitted Invalid credentials
+2026-12-17 19:21:13 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-17 19:21:14 ℹ [INFO] Submitted Invalid credentials
+2026-12-17 19:30:41 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-17 19:30:41 ℹ [INFO] Submitted Invalid credentials
+2026-12-17 19:30:41 ℹ [INFO] Verified error message: Epic sadface: Username and password do not match any user in this service
+2026-12-17 19:33:01 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-17 19:33:02 ℹ [INFO] Submitted Invalid credentials
+2026-12-17 19:33:02 ℹ [INFO] Verified error message: Epic sadface: Username and password do not match any user in this service
+2026-12-17 19:36:06 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-17 19:36:06 ℹ [INFO] Submitted Invalid credentials
+2026-12-17 19:36:06 ℹ [INFO] Verified error message: Epic sadface: Username and password do not match any user in this service
+2026-12-18 16:39:20 ℹ [INFO] starting products count and inventory page title verification
+2026-12-18 16:40:41 ℹ [INFO] starting products count and inventory page title verification
+2026-12-18 16:40:42 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-18 16:44:03 ℹ [INFO] starting products count and inventory page title verification
+2026-12-18 16:44:03 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-18 16:45:38 ℹ [INFO] starting products count and inventory page title verification
+2026-12-18 16:45:38 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-18 16:46:01 ℹ [INFO] starting products count and inventory page title verification
+2026-12-18 16:46:01 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-18 17:02:08 ℹ [INFO] starting products count and inventory page title verification
+2026-12-18 17:02:08 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-18 17:02:08 ℹ [INFO] Starting inventory product elements verification
+2026-12-18 17:02:09 ℹ [INFO] Verified names, prices, and images for 6 products
+2026-12-18 17:06:59 ℹ [INFO] Starting inventory product elements verification
+2026-12-18 17:07:00 ℹ [INFO] Starting products count and inventory page title verification
+2026-12-18 17:08:20 ℹ [INFO] Starting inventory product elements verification
+2026-12-18 17:08:21 ℹ [INFO] Starting products count and inventory page title verification
+2026-12-18 17:10:48 ℹ [INFO] Starting inventory product elements verification
+2026-12-18 17:10:49 ℹ [INFO] Starting products count and inventory page title verification
+2026-12-18 17:11:43 ℹ [INFO] Starting inventory product elements verification
+2026-12-18 17:11:43 ℹ [INFO] Starting products count and inventory page title verification
+2026-12-18 17:11:43 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-18 17:11:43 ℹ [INFO] Verified names, prices, and images for 6 products
+2026-12-18 17:13:18 ℹ [INFO] Starting products count and inventory page title verification
+2026-12-18 17:13:18 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-18 17:13:18 ℹ [INFO] Starting inventory product elements verification
+2026-12-18 17:13:18 ℹ [INFO] Verified names, prices, and images for 6 products
+2026-12-19 14:34:32 ℹ [INFO] Starting inventory product elements verification
+2026-12-19 14:34:32 ℹ [INFO] Verified names, prices, and images for 6 products
+2026-12-19 14:34:32 ℹ [INFO] Starting products count and inventory page title verification
+2026-12-19 14:34:32 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-19 14:34:36 ℹ [INFO] Strating name Z to A sorting verification
+2026-12-19 14:37:59 ℹ [INFO] Starting products count and inventory page title verification
+2026-12-19 14:37:59 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-19 14:38:00 ℹ [INFO] Starting inventory product elements verification
+2026-12-19 14:38:00 ℹ [INFO] Verified names, prices, and images for 6 products
+2026-12-19 14:38:03 ℹ [INFO] Strating name Z to A sorting verification
+2026-12-19 14:41:39 ℹ [INFO] Strating name Z to A sorting verification
+2026-12-19 14:41:39 ℹ [INFO] Verified name z to A sorting: Test.allTheThings() T-Shirt (Red) Sauce Labs Onesie Sauce Labs Fleece Jacket Sauce Labs Bolt T-Shirt Sauce Labs Bike Light Sauce Labs Backpack
+2026-12-19 14:42:16 ℹ [INFO] Strating name Z to A sorting verification
+2026-12-19 14:42:16 ℹ [INFO] Verified name z to A sorting: Test.allTheThings() T-Shirt (Red) Sauce Labs Onesie Sauce Labs Fleece Jacket Sauce Labs Bolt T-Shirt Sauce Labs Bike Light Sauce Labs Backpack
+2026-12-19 14:42:45 ℹ [INFO] Starting inventory product elements verification
+2026-12-19 14:42:45 ℹ [INFO] Verified names, prices, and images for 6 products
+2026-12-19 14:42:46 ℹ [INFO] Starting products count and inventory page title verification
+2026-12-19 14:42:46 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-19 14:42:49 ℹ [INFO] Strating name Z to A sorting verification
+2026-12-19 14:42:49 ℹ [INFO] Verified name z to A sorting: Test.allTheThings() T-Shirt (Red) Sauce Labs Onesie Sauce Labs Fleece Jacket Sauce Labs Bolt T-Shirt Sauce Labs Bike Light Sauce Labs Backpack
+2026-12-19 14:49:43 ℹ [INFO] Starting inventory product elements verification
+2026-12-19 14:49:43 ℹ [INFO] Starting products count and inventory page title verification
+2026-12-19 14:49:43 ℹ [INFO] Verified names, prices, and images for 6 products
+2026-12-19 14:49:43 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-19 14:49:48 ℹ [INFO] Starting name A to Z sorting verification
+2026-12-19 14:49:49 ℹ [INFO] Strating name Z to A sorting verification
+2026-12-19 14:49:49 ℹ [INFO] Verified name z to A sorting: Test.allTheThings() T-Shirt (Red) Sauce Labs Onesie Sauce Labs Fleece Jacket Sauce Labs Bolt T-Shirt Sauce Labs Bike Light Sauce Labs Backpack
+2026-12-19 14:50:49 ℹ [INFO] Starting products count and inventory page title verification
+2026-12-19 14:50:49 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-19 14:50:49 ℹ [INFO] Starting inventory product elements verification
+2026-12-19 14:50:50 ℹ [INFO] Verified names, prices, and images for 6 products
+2026-12-19 14:50:52 ℹ [INFO] Strating name Z to A sorting verification
+2026-12-19 14:50:52 ℹ [INFO] Verified name z to A sorting: Test.allTheThings() T-Shirt (Red) Sauce Labs Onesie Sauce Labs Fleece Jacket Sauce Labs Bolt T-Shirt Sauce Labs Bike Light Sauce Labs Backpack
+2026-12-19 14:50:53 ℹ [INFO] Starting name A to Z sorting verification
+2026-12-19 14:50:53 ℹ [INFO] Verified name A to Z sorting: Sauce Labs Backpack Sauce Labs Bike Light Sauce Labs Bolt T-Shirt Sauce Labs Fleece Jacket Sauce Labs Onesie Test.allTheThings() T-Shirt (Red)
+2026-12-19 14:59:38 ℹ [INFO] Starting products count and inventory page title verification
+2026-12-19 14:59:38 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-19 14:59:39 ℹ [INFO] Starting inventory product elements verification
+2026-12-19 14:59:39 ℹ [INFO] Verified names, prices, and images for 6 products
+2026-12-19 14:59:42 ℹ [INFO] Starting name A to Z sorting verification
+2026-12-19 14:59:42 ℹ [INFO] Verified name A to Z sorting: Sauce Labs Backpack Sauce Labs Bike Light Sauce Labs Bolt T-Shirt Sauce Labs Fleece Jacket Sauce Labs Onesie Test.allTheThings() T-Shirt (Red)
+2026-12-19 14:59:42 ℹ [INFO] Strating name Z to A sorting verification
+2026-12-19 14:59:42 ℹ [INFO] Verified name z to A sorting: Test.allTheThings() T-Shirt (Red) Sauce Labs Onesie Sauce Labs Fleece Jacket Sauce Labs Bolt T-Shirt Sauce Labs Bike Light Sauce Labs Backpack
+2026-12-19 14:59:44 ℹ [INFO] Starting price low to high sorting Verification
+2026-12-19 15:01:49 ℹ [INFO] Starting price low to high sorting Verification
+2026-12-19 15:04:08 ℹ [INFO] Starting price low to high sorting Verification
+2026-12-19 15:04:08 ℹ [INFO] Verified low to high price sorting: 7.99, 9.99, 15.99, 15.99, 29.99, 49.99
+2026-12-19 15:04:29 ℹ [INFO] Starting price low to high sorting Verification
+2026-12-19 15:04:29 ℹ [INFO] Verified low to high price sorting: 7.99, 9.99, 15.99, 15.99, 29.99, 49.99
+2026-12-19 15:09:27 ℹ [INFO] Starting Price High to low sorting verification
+2026-12-19 15:09:27 ℹ [INFO] Verified High to low price sorting: 49.99, 29.99, 15.99, 15.99, 9.99, 7.99
+2026-12-19 15:16:35 ℹ [INFO] Starting  add single product for verification
+2026-12-19 15:20:50 ℹ [INFO] Starting  add single product for verification
+2026-12-19 15:20:50 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 15:20:50 ℹ [INFO] Verified Sauce Labs Backpack increased cart badge count to 1
+2026-12-19 15:22:45 ℹ [INFO] Starting inventory product elements verification
+2026-12-19 15:22:45 ℹ [INFO] Verified names, prices, and images for 6 products
+2026-12-19 15:22:45 ℹ [INFO] Starting products count and inventory page title verification
+2026-12-19 15:22:45 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-19 15:22:48 ℹ [INFO] Strating name Z to A sorting verification
+2026-12-19 15:22:48 ℹ [INFO] Verified name z to A sorting: Test.allTheThings() T-Shirt (Red) Sauce Labs Onesie Sauce Labs Fleece Jacket Sauce Labs Bolt T-Shirt Sauce Labs Bike Light Sauce Labs Backpack
+2026-12-19 15:22:49 ℹ [INFO] Starting name A to Z sorting verification
+2026-12-19 15:22:49 ℹ [INFO] Verified name A to Z sorting: Sauce Labs Backpack Sauce Labs Bike Light Sauce Labs Bolt T-Shirt Sauce Labs Fleece Jacket Sauce Labs Onesie Test.allTheThings() T-Shirt (Red)
+2026-12-19 15:22:51 ℹ [INFO] Starting Price High to low sorting verification
+2026-12-19 15:22:51 ℹ [INFO] Verified High to low price sorting: 49.99, 29.99, 15.99, 15.99, 9.99, 7.99
+2026-12-19 15:22:52 ℹ [INFO] Starting price low to high sorting Verification
+2026-12-19 15:22:52 ℹ [INFO] Verified low to high price sorting: 7.99, 9.99, 15.99, 15.99, 29.99, 49.99
+2026-12-19 15:22:54 ℹ [INFO] Starting  add single product for verification
+2026-12-19 15:22:54 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 15:22:54 ℹ [INFO] Verified Sauce Labs Backpack increased cart badge count to 1
+2026-12-19 15:31:49 ℹ [INFO] Starting add multiple products verification: Sauce Labs Backpack, Sauce Labs Bike Light, Sauce Labs Onesie
+2026-12-19 15:31:49 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 15:31:50 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-19 15:31:50 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-19 15:31:50 ℹ [INFO] Verified cart badge count increased to 3
+2026-12-19 15:36:41 ℹ [INFO] Starting inventory product elements verification
+2026-12-19 15:36:41 ℹ [INFO] Verified names, prices, and images for 6 products
+2026-12-19 15:36:41 ℹ [INFO] Starting products count and inventory page title verification
+2026-12-19 15:36:41 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-19 15:36:44 ℹ [INFO] Strating name Z to A sorting verification
+2026-12-19 15:36:44 ℹ [INFO] Verified name z to A sorting: Test.allTheThings() T-Shirt (Red) Sauce Labs Onesie Sauce Labs Fleece Jacket Sauce Labs Bolt T-Shirt Sauce Labs Bike Light Sauce Labs Backpack
+2026-12-19 15:36:44 ℹ [INFO] Starting name A to Z sorting verification
+2026-12-19 15:36:44 ℹ [INFO] Verified name A to Z sorting: Sauce Labs Backpack Sauce Labs Bike Light Sauce Labs Bolt T-Shirt Sauce Labs Fleece Jacket Sauce Labs Onesie Test.allTheThings() T-Shirt (Red)
+2026-12-19 15:36:47 ℹ [INFO] Starting price low to high sorting Verification
+2026-12-19 15:36:47 ℹ [INFO] Verified low to high price sorting: 7.99, 9.99, 15.99, 15.99, 29.99, 49.99
+2026-12-19 15:36:48 ℹ [INFO] Starting Price High to low sorting verification
+2026-12-19 15:36:48 ℹ [INFO] Verified High to low price sorting: 49.99, 29.99, 15.99, 15.99, 9.99, 7.99
+2026-12-19 15:36:50 ℹ [INFO] Starting  add single product for verification
+2026-12-19 15:36:50 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 15:36:50 ℹ [INFO] Verified Sauce Labs Backpack increased cart badge count to 1
+2026-12-19 15:36:51 ℹ [INFO] Starting add multiple products verification: Sauce Labs Backpack, Sauce Labs Bike Light, Sauce Labs Onesie
+2026-12-19 15:36:51 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 15:36:51 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-19 15:36:51 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-19 15:36:51 ℹ [INFO] Verified cart badge count increased to 3
+2026-12-19 15:36:53 ℹ [INFO] Starting remove products from inventory
+2026-12-19 15:36:53 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 15:43:47 ℹ [INFO] Starting remove products from inventory
+2026-12-19 15:43:47 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 15:45:26 ℹ [INFO] Starting remove products from inventory
+2026-12-19 15:45:26 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 15:45:26 ℹ [INFO] Removed product from inventory: Sauce Labs Backpack
+2026-12-19 15:45:26 ℹ [INFO] Verified removing Sauce Labs Backpack returned cart badge from 1 to 0
+2026-12-19 15:45:58 ℹ [INFO] Starting remove products from inventory
+2026-12-19 15:45:59 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 15:45:59 ℹ [INFO] Removed product from inventory: Sauce Labs Backpack
+2026-12-19 15:45:59 ℹ [INFO] Verified removing Sauce Labs Backpack returned cart badge from 1 to 0
+2026-12-19 16:04:14 ℹ [INFO] Starting page detail verification
+2026-12-19 16:05:11 ℹ [INFO] Starting page detail verification
+2026-12-19 16:05:56 ℹ [INFO] Starting page detail verification
+2026-12-19 16:05:57 ℹ [INFO] Verified Sauce Labs Backpack product details page
+2026-12-19 16:15:13 ℹ [INFO] Starting detailed Sauce Labs Bike Light verification
+2026-12-19 16:17:09 ℹ [INFO] Starting detailed Sauce Labs Bike Light verification
+2026-12-19 16:17:09 ℹ [INFO] Verified Sauce Labs Bike Light name, description, price, and Add to cart button
+2026-12-19 16:18:08 ℹ [INFO] Starting products count and inventory page title verification
+2026-12-19 16:18:08 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-19 16:18:08 ℹ [INFO] Starting inventory product elements verification
+2026-12-19 16:18:08 ℹ [INFO] Verified names, prices, and images for 6 products
+2026-12-19 16:18:11 ℹ [INFO] Starting name A to Z sorting verification
+2026-12-19 16:18:11 ℹ [INFO] Verified name A to Z sorting: Sauce Labs Backpack Sauce Labs Bike Light Sauce Labs Bolt T-Shirt Sauce Labs Fleece Jacket Sauce Labs Onesie Test.allTheThings() T-Shirt (Red)
+2026-12-19 16:18:12 ℹ [INFO] Strating name Z to A sorting verification
+2026-12-19 16:18:12 ℹ [INFO] Verified name z to A sorting: Test.allTheThings() T-Shirt (Red) Sauce Labs Onesie Sauce Labs Fleece Jacket Sauce Labs Bolt T-Shirt Sauce Labs Bike Light Sauce Labs Backpack
+2026-12-19 16:18:14 ℹ [INFO] Starting price low to high sorting Verification
+2026-12-19 16:18:14 ℹ [INFO] Verified low to high price sorting: 7.99, 9.99, 15.99, 15.99, 29.99, 49.99
+2026-12-19 16:18:15 ℹ [INFO] Starting Price High to low sorting verification
+2026-12-19 16:18:15 ℹ [INFO] Verified High to low price sorting: 49.99, 29.99, 15.99, 15.99, 9.99, 7.99
+2026-12-19 16:18:17 ℹ [INFO] Starting  add single product for verification
+2026-12-19 16:18:18 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 16:18:18 ℹ [INFO] Verified Sauce Labs Backpack increased cart badge count to 1
+2026-12-19 16:18:18 ℹ [INFO] Starting add multiple products verification: Sauce Labs Backpack, Sauce Labs Bike Light, Sauce Labs Onesie
+2026-12-19 16:18:18 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 16:18:18 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-19 16:18:18 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-19 16:18:18 ℹ [INFO] Verified cart badge count increased to 3
+2026-12-19 16:18:21 ℹ [INFO] Starting remove products from inventory
+2026-12-19 16:18:21 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 16:18:21 ℹ [INFO] Removed product from inventory: Sauce Labs Backpack
+2026-12-19 16:18:21 ℹ [INFO] Verified removing Sauce Labs Backpack returned cart badge from 1 to 0
+2026-12-19 16:18:22 ℹ [INFO] Starting page detail verification
+2026-12-19 16:18:22 ℹ [INFO] Verified Sauce Labs Backpack product details page
+2026-12-19 16:18:24 ℹ [INFO] Starting detailed Sauce Labs Bike Light verification
+2026-12-19 16:18:24 ℹ [INFO] Verified Sauce Labs Bike Light name, description, price, and Add to cart button
+2026-12-19 16:29:00 ℹ [INFO] Starting cart scenario with 3 products
+2026-12-19 16:29:00 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 16:29:00 ℹ [INFO] Added product to cart: Sauce Labs Bolt T-Shirt
+2026-12-19 16:29:00 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-19 16:29:00 ℹ [INFO] Verified cart badge count: 3
+2026-12-19 16:31:00 ℹ [INFO] Starting cart scenario with 3 products
+2026-12-19 16:31:00 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 16:31:00 ℹ [INFO] Added product to cart: Sauce Labs Bolt T-Shirt
+2026-12-19 16:31:00 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-19 16:31:00 ℹ [INFO] Verified cart badge count: 3
+2026-12-19 16:31:20 ℹ [INFO] Starting cart scenario with 3 products
+2026-12-19 16:31:20 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 16:31:20 ℹ [INFO] Added product to cart: Sauce Labs Bolt T-Shirt
+2026-12-19 16:31:20 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-19 16:31:20 ℹ [INFO] Verified cart badge count: 3
+2026-12-19 16:35:19 ℹ [INFO] Starting cart scenario with 3 products
+2026-12-19 16:35:19 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 16:35:20 ℹ [INFO] Added product to cart: Sauce Labs Bolt T-Shirt
+2026-12-19 16:35:20 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-19 16:35:20 ℹ [INFO] Verified cart badge count: 3
+2026-12-19 16:35:20 ℹ [INFO] Opened the shopping cart
+2026-12-19 16:36:03 ℹ [INFO] Starting cart scenario with 3 products
+2026-12-19 16:36:03 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 16:36:03 ℹ [INFO] Added product to cart: Sauce Labs Bolt T-Shirt
+2026-12-19 16:36:03 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-19 16:36:03 ℹ [INFO] Verified cart badge count: 3
+2026-12-19 16:36:03 ℹ [INFO] Opened the shopping cart
+2026-12-19 16:36:03 ℹ [INFO] Verified cart contents: Sauce Labs Backpack, Sauce Labs Bolt T-Shirt, Sauce Labs Onesie
+2026-12-19 16:36:41 ℹ [INFO] Starting cart scenario with 3 products
+2026-12-19 16:36:42 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 16:36:42 ℹ [INFO] Added product to cart: Sauce Labs Bolt T-Shirt
+2026-12-19 16:36:42 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-19 16:36:42 ℹ [INFO] Verified cart badge count: 3
+2026-12-19 16:36:42 ℹ [INFO] Opened the shopping cart
+2026-12-19 16:36:42 ℹ [INFO] Verified cart contents: Sauce Labs Backpack, Sauce Labs Bolt T-Shirt, Sauce Labs Onesie
+2026-12-19 16:46:44 ℹ [INFO] Starting inventory product elements verification
+2026-12-19 16:46:44 ℹ [INFO] Verified names, prices, and images for 6 products
+2026-12-19 16:46:45 ℹ [INFO] Starting products count and inventory page title verification
+2026-12-19 16:46:45 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-19 16:46:46 ℹ [INFO] Strating name Z to A sorting verification
+2026-12-19 16:46:46 ℹ [INFO] Verified name z to A sorting: Test.allTheThings() T-Shirt (Red) Sauce Labs Onesie Sauce Labs Fleece Jacket Sauce Labs Bolt T-Shirt Sauce Labs Bike Light Sauce Labs Backpack
+2026-12-19 16:46:48 ℹ [INFO] Starting name A to Z sorting verification
+2026-12-19 16:46:49 ℹ [INFO] Verified name A to Z sorting: Sauce Labs Backpack Sauce Labs Bike Light Sauce Labs Bolt T-Shirt Sauce Labs Fleece Jacket Sauce Labs Onesie Test.allTheThings() T-Shirt (Red)
+2026-12-19 16:46:49 ℹ [INFO] Starting price low to high sorting Verification
+2026-12-19 16:46:49 ℹ [INFO] Verified low to high price sorting: 7.99, 9.99, 15.99, 15.99, 29.99, 49.99
+2026-12-19 16:46:51 ℹ [INFO] Starting  add single product for verification
+2026-12-19 16:46:52 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 16:46:52 ℹ [INFO] Verified Sauce Labs Backpack increased cart badge count to 1
+2026-12-19 16:46:52 ℹ [INFO] Starting Price High to low sorting verification
+2026-12-19 16:46:52 ℹ [INFO] Verified High to low price sorting: 49.99, 29.99, 15.99, 15.99, 9.99, 7.99
+2026-12-19 16:46:54 ℹ [INFO] Starting add multiple products verification: Sauce Labs Backpack, Sauce Labs Bike Light, Sauce Labs Onesie
+2026-12-19 16:46:54 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 16:46:54 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-19 16:46:54 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-19 16:46:54 ℹ [INFO] Verified cart badge count increased to 3
+2026-12-19 16:46:55 ℹ [INFO] Starting remove products from inventory
+2026-12-19 16:46:56 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 16:46:56 ℹ [INFO] Removed product from inventory: Sauce Labs Backpack
+2026-12-19 16:46:56 ℹ [INFO] Verified removing Sauce Labs Backpack returned cart badge from 1 to 0
+2026-12-19 16:46:57 ℹ [INFO] Starting page detail verification
+2026-12-19 16:46:57 ℹ [INFO] Verified Sauce Labs Backpack product details page
+2026-12-19 16:46:58 ℹ [INFO] Starting detailed Sauce Labs Bike Light verification
+2026-12-19 16:46:59 ℹ [INFO] Verified Sauce Labs Bike Light name, description, price, and Add to cart button
+2026-12-19 16:47:00 ℹ [INFO] Starting cart scenario with 3 products
+2026-12-19 16:47:00 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 16:47:00 ℹ [INFO] Added product to cart: Sauce Labs Bolt T-Shirt
+2026-12-19 16:47:00 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-19 16:47:00 ℹ [INFO] Verified cart badge count: 3
+2026-12-19 16:47:01 ℹ [INFO] Opened the shopping cart
+2026-12-19 16:47:01 ℹ [INFO] Verified cart contents: Sauce Labs Backpack, Sauce Labs Bolt T-Shirt, Sauce Labs Onesie
+2026-12-19 16:47:01 ℹ [INFO] Starting price verification for Sauce Labs Backpack
+2026-12-19 16:47:03 ℹ [INFO] Starting price verification for Sauce Labs Bike Light
+2026-12-19 16:47:11 ℹ [INFO] Starting price verification for Sauce Labs Fleece Jacket
+2026-12-19 16:47:12 ℹ [INFO] Starting price verification for Sauce Labs Bolt T-Shirt
+2026-12-19 16:47:19 ℹ [INFO] Starting price verification for Test.allTheThings() T-Shirt (Red)
+2026-12-19 16:47:19 ℹ [INFO] Starting price verification for Sauce Labs Onesie
+2026-12-19 16:49:36 ℹ [INFO] Starting price verification for Sauce Labs Bike Light
+2026-12-19 16:49:36 ℹ [INFO] Starting price verification for Sauce Labs Backpack
+2026-12-19 16:49:36 ℹ [INFO] Verified Sauce Labs Bike Light displays price $9.99
+2026-12-19 16:49:36 ℹ [INFO] Verified Sauce Labs Backpack displays price $29.99
+2026-12-19 16:49:38 ℹ [INFO] Starting price verification for Sauce Labs Bolt T-Shirt
+2026-12-19 16:49:38 ℹ [INFO] Starting price verification for Sauce Labs Fleece Jacket
+2026-12-19 16:49:38 ℹ [INFO] Verified Sauce Labs Bolt T-Shirt displays price $15.99
+2026-12-19 16:49:38 ℹ [INFO] Verified Sauce Labs Fleece Jacket displays price $49.99
+2026-12-19 16:49:39 ℹ [INFO] Starting price verification for Sauce Labs Onesie
+2026-12-19 16:49:39 ℹ [INFO] Verified Sauce Labs Onesie displays price $7.99
+2026-12-19 16:49:40 ℹ [INFO] Starting price verification for Test.allTheThings() T-Shirt (Red)
+2026-12-19 16:49:40 ℹ [INFO] Verified Test.allTheThings() T-Shirt (Red) displays price $15.99
+2026-12-19 16:50:36 ℹ [INFO] Starting price verification for Sauce Labs Bike Light
+2026-12-19 16:50:36 ℹ [INFO] Verified Sauce Labs Bike Light displays price $9.99
+2026-12-19 16:50:36 ℹ [INFO] Starting price verification for Sauce Labs Backpack
+2026-12-19 16:50:36 ℹ [INFO] Verified Sauce Labs Backpack displays price $29.99
+2026-12-19 16:50:39 ℹ [INFO] Starting price verification for Sauce Labs Fleece Jacket
+2026-12-19 16:50:39 ℹ [INFO] Verified Sauce Labs Fleece Jacket displays price $49.99
+2026-12-19 16:50:39 ℹ [INFO] Starting price verification for Sauce Labs Bolt T-Shirt
+2026-12-19 16:50:39 ℹ [INFO] Verified Sauce Labs Bolt T-Shirt displays price $15.99
+2026-12-19 16:50:42 ℹ [INFO] Starting price verification for Test.allTheThings() T-Shirt (Red)
+2026-12-19 16:50:42 ℹ [INFO] Verified Test.allTheThings() T-Shirt (Red) displays price $15.99
+2026-12-19 16:50:42 ℹ [INFO] Starting price verification for Sauce Labs Onesie
+2026-12-19 16:50:42 ℹ [INFO] Verified Sauce Labs Onesie displays price $7.99
+2026-12-19 16:58:31 ℹ [INFO] Starting reset app state verification
+2026-12-19 16:58:31 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 16:58:31 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-19 17:00:07 ℹ [INFO] Starting reset app state verification
+2026-12-19 17:00:08 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 17:00:08 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-19 17:00:29 ℹ [INFO] Starting reset app state verification
+2026-12-19 17:00:29 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 17:00:29 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-19 17:01:06 ℹ [INFO] Starting reset app state verification
+2026-12-19 17:01:06 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 17:01:06 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-19 17:01:07 ℹ [INFO] Verified reset app state cleared the cart badge
+2026-12-19 17:02:11 ℹ [INFO] Starting reset app state verification
+2026-12-19 17:02:11 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 17:02:11 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-19 17:02:12 ℹ [INFO] Verified reset app state cleared the cart badge
+2026-12-19 18:54:53 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 18:54:53 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-19 18:55:39 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 18:55:39 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-19 18:59:41 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 18:59:41 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-19 19:00:54 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 19:00:54 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-19 19:03:54 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 19:03:54 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-19 19:03:54 ℹ [INFO] Opened the shopping cart
+2026-12-19 19:03:55 ℹ [INFO] Verified Number of added item in cart badge
+2026-12-19 19:04:55 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-19 19:04:55 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-19 19:04:55 ℹ [INFO] Opened the shopping cart
+2026-12-19 19:04:55 ℹ [INFO] Verified Number of added item in cart badge
+2026-12-20 14:41:03 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-20 14:41:03 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-20 14:41:04 ℹ [INFO] Opened the shopping cart
+2026-12-20 14:42:15 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-20 14:42:15 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-20 14:42:15 ℹ [INFO] Opened the shopping cart
+2026-12-20 14:55:06 ℹ [INFO] Opened the shopping cart
+2026-12-20 14:59:07 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-20 14:59:07 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-20 14:59:07 ℹ [INFO] Opened the shopping cart
+2026-12-20 14:59:08 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-20 14:59:08 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-20 14:59:09 ℹ [INFO] Opened the shopping cart
+2026-12-20 14:59:09 ℹ [INFO] Verified Number of added item in cart badge
+2026-12-20 14:59:10 ℹ [INFO] Opened the shopping cart
+2026-12-20 14:59:12 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-20 14:59:12 ℹ [INFO] Opened the shopping cart
+2026-12-20 14:59:52 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-20 14:59:52 ℹ [INFO] Opened the shopping cart
+2026-12-20 15:02:06 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-20 15:02:06 ℹ [INFO] Opened the shopping cart
+2026-12-20 15:03:11 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-20 15:03:11 ℹ [INFO] Opened the shopping cart
+2026-12-20 15:03:11 ℹ [INFO] Removing item from cart: Sauce Labs Backpack
+2026-12-20 15:04:30 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-20 15:04:30 ℹ [INFO] Opened the shopping cart
+2026-12-20 15:04:30 ℹ [INFO] Removing item from cart: Sauce Labs Backpack
+2026-12-20 15:06:21 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-20 15:06:21 ℹ [INFO] Opened the shopping cart
+2026-12-20 15:06:21 ℹ [INFO] Removing item from cart: Sauce Labs Backpack
+2026-12-20 15:06:43 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-20 15:06:43 ℹ [INFO] Opened the shopping cart
+2026-12-20 15:06:43 ℹ [INFO] Removing item from cart: Sauce Labs Backpack
+2026-12-20 15:07:50 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-20 15:07:50 ℹ [INFO] Opened the shopping cart
+2026-12-20 15:07:50 ℹ [INFO] Removing item from cart: Sauce Labs Backpack
+2026-12-20 16:35:17 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-20 16:35:17 ℹ [INFO] Opened the shopping cart
+2026-12-20 16:37:10 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-20 16:37:10 ℹ [INFO] Opened the shopping cart
+2026-12-20 16:40:31 ℹ [INFO] Opened the shopping cart
+2026-12-20 16:44:05 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-20 16:44:05 ℹ [INFO] Opened the shopping cart
+2026-12-20 16:44:54 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-20 16:44:54 ℹ [INFO] Opened the shopping cart
+2026-12-20 16:57:34 ℹ [INFO] Starting  add single product for verification
+2026-12-20 16:57:34 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-20 16:57:34 ℹ [INFO] Verified Sauce Labs Backpack increased cart badge count to 1
+2026-12-20 16:58:38 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-20 16:58:38 ℹ [INFO] Opened the shopping cart
+2026-12-20 16:59:14 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-20 16:59:14 ℹ [INFO] Opened the shopping cart
+2026-12-21 13:53:47 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-21 13:53:47 ℹ [INFO] Opened the shopping cart
+2026-12-21 13:56:02 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-21 13:56:02 ℹ [INFO] Opened the shopping cart
+2026-12-21 13:57:15 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-21 13:57:15 ℹ [INFO] Opened the shopping cart
+2026-12-21 13:58:21 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-21 13:58:21 ℹ [INFO] Opened the shopping cart
+2026-12-21 14:02:12 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-21 14:02:12 ℹ [INFO] Opened the shopping cart
+2026-12-21 14:03:51 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-21 14:03:51 ℹ [INFO] Opened the shopping cart
+2026-12-21 14:08:17 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-21 14:08:17 ℹ [INFO] Opened the shopping cart
+2026-12-21 14:09:21 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-21 14:09:21 ℹ [INFO] Opened the shopping cart
+2026-12-21 14:11:22 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-21 14:11:22 ℹ [INFO] Opened the shopping cart
+2026-12-21 14:12:41 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-21 14:12:41 ℹ [INFO] Opened the shopping cart
+2026-12-21 17:44:25 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-21 17:44:25 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-21 17:44:25 ℹ [INFO] Opened the shopping cart
+2026-12-21 17:44:25 ℹ [INFO] Opened the shopping cart
+2026-12-21 17:44:50 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-21 17:44:50 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-21 17:44:50 ℹ [INFO] Opened the shopping cart
+2026-12-21 17:44:50 ℹ [INFO] Opened the shopping cart
+2026-12-21 18:13:00 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-21 18:13:00 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-21 18:13:01 ℹ [INFO] Opened the shopping cart
+2026-12-21 18:13:01 ℹ [INFO] Opened the shopping cart
+2026-12-21 18:15:18 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-21 18:15:18 ℹ [INFO] Opened the shopping cart
+2026-12-21 18:16:18 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-21 18:16:18 ℹ [INFO] Opened the shopping cart
+2026-12-21 18:16:20 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-21 18:16:20 ℹ [INFO] Opened the shopping cart
+2026-12-21 18:16:33 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-21 18:16:33 ℹ [INFO] Opened the shopping cart
+2026-12-22 07:25:52 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 07:25:52 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 07:25:52 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 07:25:52 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 07:25:52 ℹ [INFO] Opened the shopping cart
+2026-12-22 07:25:52 ℹ [INFO] Opened the shopping cart
+2026-12-22 07:25:53 ℹ [INFO] Verified Number of added item in cart badge
+2026-12-22 07:25:55 ℹ [INFO] Opened the shopping cart
+2026-12-22 07:25:55 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 07:25:55 ℹ [INFO] Opened the shopping cart
+2026-12-22 07:25:55 ℹ [INFO] Removing item from cart: Sauce Labs Backpack
+2026-12-22 07:25:58 ℹ [INFO] Opened the shopping cart
+2026-12-22 07:25:58 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 07:25:58 ℹ [INFO] Opened the shopping cart
+2026-12-22 07:26:01 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 07:26:01 ℹ [INFO] Opened the shopping cart
+2026-12-22 07:26:01 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 07:26:01 ℹ [INFO] Opened the shopping cart
+2026-12-22 07:26:03 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 07:26:03 ℹ [INFO] Opened the shopping cart
+2026-12-22 07:26:04 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 07:26:04 ℹ [INFO] Opened the shopping cart
+2026-12-22 07:26:06 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 07:26:06 ℹ [INFO] Opened the shopping cart
+2026-12-22 07:26:07 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 07:26:07 ℹ [INFO] Opened the shopping cart
+2026-12-22 07:26:15 ℹ [INFO] Starting products count and inventory page title verification
+2026-12-22 07:26:15 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-22 07:26:17 ℹ [INFO] Starting inventory product elements verification
+2026-12-22 07:26:18 ℹ [INFO] Verified names, prices, and images for 6 products
+2026-12-22 07:26:22 ℹ [INFO] Strating name Z to A sorting verification
+2026-12-22 07:26:22 ℹ [INFO] Verified name z to A sorting: Test.allTheThings() T-Shirt (Red) Sauce Labs Onesie Sauce Labs Fleece Jacket Sauce Labs Bolt T-Shirt Sauce Labs Bike Light Sauce Labs Backpack
+2026-12-22 07:26:23 ℹ [INFO] Starting name A to Z sorting verification
+2026-12-22 07:26:23 ℹ [INFO] Verified name A to Z sorting: Sauce Labs Backpack Sauce Labs Bike Light Sauce Labs Bolt T-Shirt Sauce Labs Fleece Jacket Sauce Labs Onesie Test.allTheThings() T-Shirt (Red)
+2026-12-22 07:26:25 ℹ [INFO] Starting price low to high sorting Verification
+2026-12-22 07:26:25 ℹ [INFO] Verified low to high price sorting: 7.99, 9.99, 15.99, 15.99, 29.99, 49.99
+2026-12-22 07:26:26 ℹ [INFO] Starting Price High to low sorting verification
+2026-12-22 07:26:26 ℹ [INFO] Verified High to low price sorting: 49.99, 29.99, 15.99, 15.99, 9.99, 7.99
+2026-12-22 07:26:29 ℹ [INFO] Starting  add single product for verification
+2026-12-22 07:26:29 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 07:26:29 ℹ [INFO] Verified Sauce Labs Backpack increased cart badge count to 1
+2026-12-22 07:26:30 ℹ [INFO] Starting add multiple products verification: Sauce Labs Backpack, Sauce Labs Bike Light, Sauce Labs Onesie
+2026-12-22 07:26:30 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 07:26:31 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 07:26:31 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-22 07:26:31 ℹ [INFO] Verified cart badge count increased to 3
+2026-12-22 07:26:33 ℹ [INFO] Starting remove products from inventory
+2026-12-22 07:26:33 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 07:26:33 ℹ [INFO] Removed product from inventory: Sauce Labs Backpack
+2026-12-22 07:26:33 ℹ [INFO] Verified removing Sauce Labs Backpack returned cart badge from 1 to 0
+2026-12-22 07:26:34 ℹ [INFO] Starting page detail verification
+2026-12-22 07:26:35 ℹ [INFO] Verified Sauce Labs Backpack product details page
+2026-12-22 07:26:38 ℹ [INFO] Starting detailed Sauce Labs Bike Light verification
+2026-12-22 07:26:39 ℹ [INFO] Verified Sauce Labs Bike Light name, description, price, and Add to cart button
+2026-12-22 07:26:39 ℹ [INFO] Starting cart scenario with 3 products
+2026-12-22 07:26:40 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 07:26:41 ℹ [INFO] Added product to cart: Sauce Labs Bolt T-Shirt
+2026-12-22 07:26:41 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-22 07:26:41 ℹ [INFO] Verified cart badge count: 3
+2026-12-22 07:26:41 ℹ [INFO] Opened the shopping cart
+2026-12-22 07:26:41 ℹ [INFO] Verified cart contents: Sauce Labs Backpack, Sauce Labs Bolt T-Shirt, Sauce Labs Onesie
+2026-12-22 07:26:43 ℹ [INFO] Starting price verification for Sauce Labs Backpack
+2026-12-22 07:26:43 ℹ [INFO] Verified Sauce Labs Backpack displays price $29.99
+2026-12-22 07:26:45 ℹ [INFO] Starting price verification for Sauce Labs Bike Light
+2026-12-22 07:26:45 ℹ [INFO] Verified Sauce Labs Bike Light displays price $9.99
+2026-12-22 07:26:57 ℹ [INFO] Starting price verification for Sauce Labs Fleece Jacket
+2026-12-22 07:26:57 ℹ [INFO] Verified Sauce Labs Fleece Jacket displays price $49.99
+2026-12-22 07:26:57 ℹ [INFO] Starting price verification for Sauce Labs Bolt T-Shirt
+2026-12-22 07:26:57 ℹ [INFO] Verified Sauce Labs Bolt T-Shirt displays price $15.99
+2026-12-22 07:27:01 ℹ [INFO] Starting price verification for Test.allTheThings() T-Shirt (Red)
+2026-12-22 07:27:01 ℹ [INFO] Verified Test.allTheThings() T-Shirt (Red) displays price $15.99
+2026-12-22 07:27:01 ℹ [INFO] Starting price verification for Sauce Labs Onesie
+2026-12-22 07:27:01 ℹ [INFO] Verified Sauce Labs Onesie displays price $7.99
+2026-12-22 07:27:04 ℹ [INFO] Starting reset app state verification
+2026-12-22 07:27:05 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 07:27:05 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 07:27:06 ℹ [INFO] Verified reset app state cleared the cart badge
+2026-12-22 07:27:22 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 07:27:25 ℹ [INFO] Verified expected login error for lockedOut
+2026-12-22 07:27:27 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 07:27:31 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-22 07:27:31 ℹ [INFO] Submitted Invalid credentials
+2026-12-22 07:27:31 ℹ [INFO] Verified error message: Epic sadface: Username and password do not match any user in this service
+2026-12-22 07:27:33 ℹ [INFO] Open login page url() {
+        return this._mainFrame.url();
+      }
+2026-12-22 07:27:34 ℹ [INFO] Submitted credential for users: standard_user
+2026-12-22 07:27:34 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 07:27:34 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 08:46:53 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:46:53 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:46:53 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 08:46:53 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 08:46:53 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:46:53 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:46:53 ℹ [INFO] Verified Number of added item in cart badge
+2026-12-22 08:46:55 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:46:55 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:46:56 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:46:56 ℹ [INFO] Removing item from cart: Sauce Labs Backpack
+2026-12-22 08:46:57 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:46:57 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:46:58 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:46:59 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:46:59 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:47:00 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:47:00 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:47:02 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:47:02 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:47:03 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:47:03 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:47:04 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:47:04 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:47:05 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:47:05 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:47:10 ℹ [INFO] Starting products count and inventory page title verification
+2026-12-22 08:47:10 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-22 08:47:12 ℹ [INFO] Starting inventory product elements verification
+2026-12-22 08:47:12 ℹ [INFO] Verified names, prices, and images for 6 products
+2026-12-22 08:47:13 ℹ [INFO] Strating name Z to A sorting verification
+2026-12-22 08:47:13 ℹ [INFO] Verified name z to A sorting: Test.allTheThings() T-Shirt (Red) Sauce Labs Onesie Sauce Labs Fleece Jacket Sauce Labs Bolt T-Shirt Sauce Labs Bike Light Sauce Labs Backpack
+2026-12-22 08:47:15 ℹ [INFO] Starting name A to Z sorting verification
+2026-12-22 08:47:15 ℹ [INFO] Verified name A to Z sorting: Sauce Labs Backpack Sauce Labs Bike Light Sauce Labs Bolt T-Shirt Sauce Labs Fleece Jacket Sauce Labs Onesie Test.allTheThings() T-Shirt (Red)
+2026-12-22 08:47:17 ℹ [INFO] Starting price low to high sorting Verification
+2026-12-22 08:47:17 ℹ [INFO] Verified low to high price sorting: 7.99, 9.99, 15.99, 15.99, 29.99, 49.99
+2026-12-22 08:47:17 ℹ [INFO] Starting Price High to low sorting verification
+2026-12-22 08:47:17 ℹ [INFO] Verified High to low price sorting: 49.99, 29.99, 15.99, 15.99, 9.99, 7.99
+2026-12-22 08:47:19 ℹ [INFO] Starting  add single product for verification
+2026-12-22 08:47:19 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:47:19 ℹ [INFO] Verified Sauce Labs Backpack increased cart badge count to 1
+2026-12-22 08:47:19 ℹ [INFO] Starting add multiple products verification: Sauce Labs Backpack, Sauce Labs Bike Light, Sauce Labs Onesie
+2026-12-22 08:47:19 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:47:19 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 08:47:19 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-22 08:47:19 ℹ [INFO] Verified cart badge count increased to 3
+2026-12-22 08:47:20 ℹ [INFO] Starting remove products from inventory
+2026-12-22 08:47:21 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:47:21 ℹ [INFO] Removed product from inventory: Sauce Labs Backpack
+2026-12-22 08:47:21 ℹ [INFO] Verified removing Sauce Labs Backpack returned cart badge from 1 to 0
+2026-12-22 08:47:21 ℹ [INFO] Starting page detail verification
+2026-12-22 08:47:21 ℹ [INFO] Verified Sauce Labs Backpack product details page
+2026-12-22 08:47:22 ℹ [INFO] Starting detailed Sauce Labs Bike Light verification
+2026-12-22 08:47:22 ℹ [INFO] Verified Sauce Labs Bike Light name, description, price, and Add to cart button
+2026-12-22 08:47:23 ℹ [INFO] Starting cart scenario with 3 products
+2026-12-22 08:47:23 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:47:23 ℹ [INFO] Added product to cart: Sauce Labs Bolt T-Shirt
+2026-12-22 08:47:23 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-22 08:47:23 ℹ [INFO] Verified cart badge count: 3
+2026-12-22 08:47:23 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:47:23 ℹ [INFO] Verified cart contents: Sauce Labs Backpack, Sauce Labs Bolt T-Shirt, Sauce Labs Onesie
+2026-12-22 08:47:24 ℹ [INFO] Starting price verification for Sauce Labs Backpack
+2026-12-22 08:47:24 ℹ [INFO] Verified Sauce Labs Backpack displays price $29.99
+2026-12-22 08:47:25 ℹ [INFO] Starting price verification for Sauce Labs Bike Light
+2026-12-22 08:47:25 ℹ [INFO] Verified Sauce Labs Bike Light displays price $9.99
+2026-12-22 08:47:26 ℹ [INFO] Starting price verification for Sauce Labs Bolt T-Shirt
+2026-12-22 08:47:26 ℹ [INFO] Verified Sauce Labs Bolt T-Shirt displays price $15.99
+2026-12-22 08:47:27 ℹ [INFO] Starting price verification for Sauce Labs Fleece Jacket
+2026-12-22 08:47:27 ℹ [INFO] Verified Sauce Labs Fleece Jacket displays price $49.99
+2026-12-22 08:47:28 ℹ [INFO] Starting price verification for Sauce Labs Onesie
+2026-12-22 08:47:28 ℹ [INFO] Verified Sauce Labs Onesie displays price $7.99
+2026-12-22 08:47:29 ℹ [INFO] Starting price verification for Test.allTheThings() T-Shirt (Red)
+2026-12-22 08:47:29 ℹ [INFO] Verified Test.allTheThings() T-Shirt (Red) displays price $15.99
+2026-12-22 08:47:30 ℹ [INFO] Starting reset app state verification
+2026-12-22 08:47:30 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:47:30 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 08:47:31 ℹ [INFO] Verified reset app state cleared the cart badge
+2026-12-22 08:47:39 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 08:47:41 ℹ [INFO] Verified expected login error for lockedOut
+2026-12-22 08:47:43 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 08:47:45 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-22 08:47:45 ℹ [INFO] Submitted Invalid credentials
+2026-12-22 08:47:45 ℹ [INFO] Verified error message: Epic sadface: Username and password do not match any user in this service
+2026-12-22 08:47:46 ℹ [INFO] Open login page url() {
+        return this._mainFrame.url();
+      }
+2026-12-22 08:47:47 ℹ [INFO] Submitted credential for users: standard_user
+2026-12-22 08:47:47 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 08:47:49 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 08:51:25 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:51:25 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 08:51:25 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:51:25 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:51:26 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 08:51:26 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:51:26 ℹ [INFO] Verified Number of added item in cart badge
+2026-12-22 08:51:28 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:51:28 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:51:28 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:51:28 ℹ [INFO] Removing item from cart: Sauce Labs Backpack
+2026-12-22 08:51:30 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:51:30 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:51:31 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:51:32 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:51:32 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:51:33 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:51:33 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:51:34 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:51:34 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:51:35 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:51:35 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:51:36 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:51:36 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:51:37 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:51:37 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:51:41 ℹ [INFO] Starting products count and inventory page title verification
+2026-12-22 08:51:41 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-22 08:51:43 ℹ [INFO] Starting inventory product elements verification
+2026-12-22 08:51:43 ℹ [INFO] Verified names, prices, and images for 6 products
+2026-12-22 08:51:45 ℹ [INFO] Strating name Z to A sorting verification
+2026-12-22 08:51:45 ℹ [INFO] Verified name z to A sorting: Test.allTheThings() T-Shirt (Red) Sauce Labs Onesie Sauce Labs Fleece Jacket Sauce Labs Bolt T-Shirt Sauce Labs Bike Light Sauce Labs Backpack
+2026-12-22 08:51:47 ℹ [INFO] Starting name A to Z sorting verification
+2026-12-22 08:51:47 ℹ [INFO] Verified name A to Z sorting: Sauce Labs Backpack Sauce Labs Bike Light Sauce Labs Bolt T-Shirt Sauce Labs Fleece Jacket Sauce Labs Onesie Test.allTheThings() T-Shirt (Red)
+2026-12-22 08:51:48 ℹ [INFO] Starting price low to high sorting Verification
+2026-12-22 08:51:48 ℹ [INFO] Verified low to high price sorting: 7.99, 9.99, 15.99, 15.99, 29.99, 49.99
+2026-12-22 08:51:49 ℹ [INFO] Starting Price High to low sorting verification
+2026-12-22 08:51:49 ℹ [INFO] Verified High to low price sorting: 49.99, 29.99, 15.99, 15.99, 9.99, 7.99
+2026-12-22 08:51:51 ℹ [INFO] Starting  add single product for verification
+2026-12-22 08:51:51 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:51:51 ℹ [INFO] Verified Sauce Labs Backpack increased cart badge count to 1
+2026-12-22 08:51:52 ℹ [INFO] Starting add multiple products verification: Sauce Labs Backpack, Sauce Labs Bike Light, Sauce Labs Onesie
+2026-12-22 08:51:52 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:51:52 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 08:51:52 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-22 08:51:52 ℹ [INFO] Verified cart badge count increased to 3
+2026-12-22 08:51:53 ℹ [INFO] Starting remove products from inventory
+2026-12-22 08:51:53 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:51:53 ℹ [INFO] Removed product from inventory: Sauce Labs Backpack
+2026-12-22 08:51:53 ℹ [INFO] Verified removing Sauce Labs Backpack returned cart badge from 1 to 0
+2026-12-22 08:51:54 ℹ [INFO] Starting page detail verification
+2026-12-22 08:51:54 ℹ [INFO] Verified Sauce Labs Backpack product details page
+2026-12-22 08:51:55 ℹ [INFO] Starting detailed Sauce Labs Bike Light verification
+2026-12-22 08:51:55 ℹ [INFO] Verified Sauce Labs Bike Light name, description, price, and Add to cart button
+2026-12-22 08:51:56 ℹ [INFO] Starting cart scenario with 3 products
+2026-12-22 08:51:56 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:51:56 ℹ [INFO] Added product to cart: Sauce Labs Bolt T-Shirt
+2026-12-22 08:51:56 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-22 08:51:56 ℹ [INFO] Verified cart badge count: 3
+2026-12-22 08:51:56 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:51:56 ℹ [INFO] Verified cart contents: Sauce Labs Backpack, Sauce Labs Bolt T-Shirt, Sauce Labs Onesie
+2026-12-22 08:51:57 ℹ [INFO] Starting price verification for Sauce Labs Backpack
+2026-12-22 08:51:57 ℹ [INFO] Verified Sauce Labs Backpack displays price $29.99
+2026-12-22 08:51:58 ℹ [INFO] Starting price verification for Sauce Labs Bike Light
+2026-12-22 08:51:58 ℹ [INFO] Verified Sauce Labs Bike Light displays price $9.99
+2026-12-22 08:51:59 ℹ [INFO] Starting price verification for Sauce Labs Bolt T-Shirt
+2026-12-22 08:51:59 ℹ [INFO] Verified Sauce Labs Bolt T-Shirt displays price $15.99
+2026-12-22 08:52:00 ℹ [INFO] Starting price verification for Sauce Labs Fleece Jacket
+2026-12-22 08:52:00 ℹ [INFO] Verified Sauce Labs Fleece Jacket displays price $49.99
+2026-12-22 08:52:01 ℹ [INFO] Starting price verification for Sauce Labs Onesie
+2026-12-22 08:52:01 ℹ [INFO] Verified Sauce Labs Onesie displays price $7.99
+2026-12-22 08:52:02 ℹ [INFO] Starting price verification for Test.allTheThings() T-Shirt (Red)
+2026-12-22 08:52:02 ℹ [INFO] Verified Test.allTheThings() T-Shirt (Red) displays price $15.99
+2026-12-22 08:52:03 ℹ [INFO] Starting reset app state verification
+2026-12-22 08:52:03 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:52:04 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 08:52:05 ℹ [INFO] Verified reset app state cleared the cart badge
+2026-12-22 08:52:13 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 08:52:14 ℹ [INFO] Verified expected login error for lockedOut
+2026-12-22 08:52:16 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 08:52:19 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-22 08:52:19 ℹ [INFO] Submitted Invalid credentials
+2026-12-22 08:52:19 ℹ [INFO] Verified error message: Epic sadface: Username and password do not match any user in this service
+2026-12-22 08:52:20 ℹ [INFO] Open login page url() {
+        return this._mainFrame.url();
+      }
+2026-12-22 08:52:20 ℹ [INFO] Submitted credential for users: standard_user
+2026-12-22 08:52:20 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 08:52:22 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 08:57:00 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:57:00 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:57:00 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 08:57:00 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 08:57:01 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:57:01 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:57:01 ℹ [INFO] Verified Number of added item in cart badge
+2026-12-22 08:57:03 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:57:03 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:57:03 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:57:03 ℹ [INFO] Removing item from cart: Sauce Labs Backpack
+2026-12-22 08:57:05 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:57:05 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:57:05 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:57:08 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:57:08 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:57:08 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:57:08 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:57:10 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:57:10 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:57:10 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:57:11 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:57:13 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:57:13 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:57:13 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:57:13 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:57:15 ℹ [INFO] Starting products count and inventory page title verification
+2026-12-22 08:57:15 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-22 08:57:16 ℹ [INFO] Starting inventory product elements verification
+2026-12-22 08:57:16 ℹ [INFO] Verified names, prices, and images for 6 products
+2026-12-22 08:57:17 ℹ [INFO] Strating name Z to A sorting verification
+2026-12-22 08:57:17 ℹ [INFO] Verified name z to A sorting: Test.allTheThings() T-Shirt (Red) Sauce Labs Onesie Sauce Labs Fleece Jacket Sauce Labs Bolt T-Shirt Sauce Labs Bike Light Sauce Labs Backpack
+2026-12-22 08:57:18 ℹ [INFO] Starting name A to Z sorting verification
+2026-12-22 08:57:18 ℹ [INFO] Verified name A to Z sorting: Sauce Labs Backpack Sauce Labs Bike Light Sauce Labs Bolt T-Shirt Sauce Labs Fleece Jacket Sauce Labs Onesie Test.allTheThings() T-Shirt (Red)
+2026-12-22 08:57:20 ℹ [INFO] Starting price low to high sorting Verification
+2026-12-22 08:57:20 ℹ [INFO] Verified low to high price sorting: 7.99, 9.99, 15.99, 15.99, 29.99, 49.99
+2026-12-22 08:57:21 ℹ [INFO] Starting Price High to low sorting verification
+2026-12-22 08:57:21 ℹ [INFO] Verified High to low price sorting: 49.99, 29.99, 15.99, 15.99, 9.99, 7.99
+2026-12-22 08:57:22 ℹ [INFO] Starting  add single product for verification
+2026-12-22 08:57:22 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:57:22 ℹ [INFO] Verified Sauce Labs Backpack increased cart badge count to 1
+2026-12-22 08:57:23 ℹ [INFO] Starting add multiple products verification: Sauce Labs Backpack, Sauce Labs Bike Light, Sauce Labs Onesie
+2026-12-22 08:57:23 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:57:23 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 08:57:23 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-22 08:57:23 ℹ [INFO] Verified cart badge count increased to 3
+2026-12-22 08:57:24 ℹ [INFO] Starting remove products from inventory
+2026-12-22 08:57:24 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:57:24 ℹ [INFO] Removed product from inventory: Sauce Labs Backpack
+2026-12-22 08:57:24 ℹ [INFO] Verified removing Sauce Labs Backpack returned cart badge from 1 to 0
+2026-12-22 08:57:25 ℹ [INFO] Starting page detail verification
+2026-12-22 08:57:25 ℹ [INFO] Verified Sauce Labs Backpack product details page
+2026-12-22 08:57:26 ℹ [INFO] Starting detailed Sauce Labs Bike Light verification
+2026-12-22 08:57:27 ℹ [INFO] Verified Sauce Labs Bike Light name, description, price, and Add to cart button
+2026-12-22 08:57:28 ℹ [INFO] Starting cart scenario with 3 products
+2026-12-22 08:57:28 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:57:28 ℹ [INFO] Added product to cart: Sauce Labs Bolt T-Shirt
+2026-12-22 08:57:28 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-22 08:57:28 ℹ [INFO] Verified cart badge count: 3
+2026-12-22 08:57:28 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:57:28 ℹ [INFO] Verified cart contents: Sauce Labs Backpack, Sauce Labs Bolt T-Shirt, Sauce Labs Onesie
+2026-12-22 08:57:30 ℹ [INFO] Starting price verification for Sauce Labs Backpack
+2026-12-22 08:57:30 ℹ [INFO] Verified Sauce Labs Backpack displays price $29.99
+2026-12-22 08:57:31 ℹ [INFO] Starting price verification for Sauce Labs Bike Light
+2026-12-22 08:57:31 ℹ [INFO] Verified Sauce Labs Bike Light displays price $9.99
+2026-12-22 08:57:32 ℹ [INFO] Starting price verification for Sauce Labs Bolt T-Shirt
+2026-12-22 08:57:32 ℹ [INFO] Verified Sauce Labs Bolt T-Shirt displays price $15.99
+2026-12-22 08:57:33 ℹ [INFO] Starting price verification for Sauce Labs Fleece Jacket
+2026-12-22 08:57:33 ℹ [INFO] Verified Sauce Labs Fleece Jacket displays price $49.99
+2026-12-22 08:57:34 ℹ [INFO] Starting price verification for Sauce Labs Onesie
+2026-12-22 08:57:34 ℹ [INFO] Verified Sauce Labs Onesie displays price $7.99
+2026-12-22 08:57:35 ℹ [INFO] Starting price verification for Test.allTheThings() T-Shirt (Red)
+2026-12-22 08:57:35 ℹ [INFO] Verified Test.allTheThings() T-Shirt (Red) displays price $15.99
+2026-12-22 08:57:36 ℹ [INFO] Starting reset app state verification
+2026-12-22 08:57:36 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:57:36 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 08:57:37 ℹ [INFO] Verified reset app state cleared the cart badge
+2026-12-22 08:58:28 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:58:28 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:58:28 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 08:58:28 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:58:28 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 08:58:28 ℹ [INFO] Verified Number of added item in cart badge
+2026-12-22 08:58:28 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:58:30 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:58:30 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:58:31 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:58:31 ℹ [INFO] Removing item from cart: Sauce Labs Backpack
+2026-12-22 08:58:33 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:58:33 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:58:34 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:58:35 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:58:35 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:58:37 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:58:37 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:58:38 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:58:38 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:58:39 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:58:39 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:58:40 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:58:40 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:58:42 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:58:42 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:58:47 ℹ [INFO] Starting products count and inventory page title verification
+2026-12-22 08:58:47 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-22 08:58:50 ℹ [INFO] Starting inventory product elements verification
+2026-12-22 08:58:50 ℹ [INFO] Verified names, prices, and images for 6 products
+2026-12-22 08:58:54 ℹ [INFO] Strating name Z to A sorting verification
+2026-12-22 08:58:54 ℹ [INFO] Verified name z to A sorting: Test.allTheThings() T-Shirt (Red) Sauce Labs Onesie Sauce Labs Fleece Jacket Sauce Labs Bolt T-Shirt Sauce Labs Bike Light Sauce Labs Backpack
+2026-12-22 08:58:55 ℹ [INFO] Starting name A to Z sorting verification
+2026-12-22 08:58:55 ℹ [INFO] Verified name A to Z sorting: Sauce Labs Backpack Sauce Labs Bike Light Sauce Labs Bolt T-Shirt Sauce Labs Fleece Jacket Sauce Labs Onesie Test.allTheThings() T-Shirt (Red)
+2026-12-22 08:58:56 ℹ [INFO] Starting price low to high sorting Verification
+2026-12-22 08:58:56 ℹ [INFO] Verified low to high price sorting: 7.99, 9.99, 15.99, 15.99, 29.99, 49.99
+2026-12-22 08:58:57 ℹ [INFO] Starting Price High to low sorting verification
+2026-12-22 08:58:57 ℹ [INFO] Verified High to low price sorting: 49.99, 29.99, 15.99, 15.99, 9.99, 7.99
+2026-12-22 08:58:59 ℹ [INFO] Starting  add single product for verification
+2026-12-22 08:58:59 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:58:59 ℹ [INFO] Verified Sauce Labs Backpack increased cart badge count to 1
+2026-12-22 08:59:00 ℹ [INFO] Starting add multiple products verification: Sauce Labs Backpack, Sauce Labs Bike Light, Sauce Labs Onesie
+2026-12-22 08:59:00 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:59:00 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 08:59:00 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-22 08:59:00 ℹ [INFO] Verified cart badge count increased to 3
+2026-12-22 08:59:01 ℹ [INFO] Starting remove products from inventory
+2026-12-22 08:59:01 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:59:02 ℹ [INFO] Removed product from inventory: Sauce Labs Backpack
+2026-12-22 08:59:02 ℹ [INFO] Verified removing Sauce Labs Backpack returned cart badge from 1 to 0
+2026-12-22 08:59:02 ℹ [INFO] Starting page detail verification
+2026-12-22 08:59:02 ℹ [INFO] Verified Sauce Labs Backpack product details page
+2026-12-22 08:59:05 ℹ [INFO] Starting cart scenario with 3 products
+2026-12-22 08:59:05 ℹ [INFO] Starting detailed Sauce Labs Bike Light verification
+2026-12-22 08:59:05 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:59:05 ℹ [INFO] Added product to cart: Sauce Labs Bolt T-Shirt
+2026-12-22 08:59:05 ℹ [INFO] Verified Sauce Labs Bike Light name, description, price, and Add to cart button
+2026-12-22 08:59:05 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-22 08:59:05 ℹ [INFO] Verified cart badge count: 3
+2026-12-22 08:59:05 ℹ [INFO] Opened the shopping cart
+2026-12-22 08:59:05 ℹ [INFO] Verified cart contents: Sauce Labs Backpack, Sauce Labs Bolt T-Shirt, Sauce Labs Onesie
+2026-12-22 08:59:07 ℹ [INFO] Starting price verification for Sauce Labs Backpack
+2026-12-22 08:59:07 ℹ [INFO] Verified Sauce Labs Backpack displays price $29.99
+2026-12-22 08:59:08 ℹ [INFO] Starting price verification for Sauce Labs Bike Light
+2026-12-22 08:59:08 ℹ [INFO] Verified Sauce Labs Bike Light displays price $9.99
+2026-12-22 08:59:10 ℹ [INFO] Starting price verification for Sauce Labs Bolt T-Shirt
+2026-12-22 08:59:10 ℹ [INFO] Verified Sauce Labs Bolt T-Shirt displays price $15.99
+2026-12-22 08:59:11 ℹ [INFO] Starting price verification for Sauce Labs Fleece Jacket
+2026-12-22 08:59:11 ℹ [INFO] Verified Sauce Labs Fleece Jacket displays price $49.99
+2026-12-22 08:59:12 ℹ [INFO] Starting price verification for Sauce Labs Onesie
+2026-12-22 08:59:12 ℹ [INFO] Verified Sauce Labs Onesie displays price $7.99
+2026-12-22 08:59:13 ℹ [INFO] Starting price verification for Test.allTheThings() T-Shirt (Red)
+2026-12-22 08:59:13 ℹ [INFO] Verified Test.allTheThings() T-Shirt (Red) displays price $15.99
+2026-12-22 08:59:16 ℹ [INFO] Starting reset app state verification
+2026-12-22 08:59:16 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 08:59:16 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 08:59:17 ℹ [INFO] Verified reset app state cleared the cart badge
+2026-12-22 08:59:27 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 08:59:29 ℹ [INFO] Verified expected login error for lockedOut
+2026-12-22 08:59:30 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 08:59:33 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-22 08:59:33 ℹ [INFO] Submitted Invalid credentials
+2026-12-22 08:59:33 ℹ [INFO] Verified error message: Epic sadface: Username and password do not match any user in this service
+2026-12-22 08:59:34 ℹ [INFO] Open login page url() {
+        return this._mainFrame.url();
+      }
+2026-12-22 08:59:35 ℹ [INFO] Submitted credential for users: standard_user
+2026-12-22 08:59:35 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 08:59:37 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 09:03:25 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 09:03:25 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 09:03:25 ℹ [INFO] Opened the shopping cart
+2026-12-22 09:03:25 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 09:03:25 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 09:03:26 ℹ [INFO] Opened the shopping cart
+2026-12-22 09:03:26 ℹ [INFO] Verified Number of added item in cart badge
+2026-12-22 09:03:28 ℹ [INFO] Opened the shopping cart
+2026-12-22 09:03:28 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 09:03:28 ℹ [INFO] Opened the shopping cart
+2026-12-22 09:03:28 ℹ [INFO] Removing item from cart: Sauce Labs Backpack
+2026-12-22 09:03:30 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 09:03:30 ℹ [INFO] Opened the shopping cart
+2026-12-22 09:03:31 ℹ [INFO] Opened the shopping cart
+2026-12-22 09:03:32 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 09:03:32 ℹ [INFO] Opened the shopping cart
+2026-12-22 09:03:35 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 09:03:35 ℹ [INFO] Opened the shopping cart
+2026-12-22 09:03:36 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 09:03:36 ℹ [INFO] Opened the shopping cart
+2026-12-22 09:03:37 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 09:03:37 ℹ [INFO] Opened the shopping cart
+2026-12-22 09:03:39 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 09:03:39 ℹ [INFO] Opened the shopping cart
+2026-12-22 09:03:39 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 09:03:39 ℹ [INFO] Opened the shopping cart
+2026-12-22 09:03:44 ℹ [INFO] Starting products count and inventory page title verification
+2026-12-22 09:03:44 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-22 09:03:45 ℹ [INFO] Starting inventory product elements verification
+2026-12-22 09:03:45 ℹ [INFO] Verified names, prices, and images for 6 products
+2026-12-22 09:03:47 ℹ [INFO] Strating name Z to A sorting verification
+2026-12-22 09:03:47 ℹ [INFO] Verified name z to A sorting: Test.allTheThings() T-Shirt (Red) Sauce Labs Onesie Sauce Labs Fleece Jacket Sauce Labs Bolt T-Shirt Sauce Labs Bike Light Sauce Labs Backpack
+2026-12-22 09:03:48 ℹ [INFO] Starting name A to Z sorting verification
+2026-12-22 09:03:49 ℹ [INFO] Verified name A to Z sorting: Sauce Labs Backpack Sauce Labs Bike Light Sauce Labs Bolt T-Shirt Sauce Labs Fleece Jacket Sauce Labs Onesie Test.allTheThings() T-Shirt (Red)
+2026-12-22 09:03:50 ℹ [INFO] Starting price low to high sorting Verification
+2026-12-22 09:03:50 ℹ [INFO] Verified low to high price sorting: 7.99, 9.99, 15.99, 15.99, 29.99, 49.99
+2026-12-22 09:03:51 ℹ [INFO] Starting Price High to low sorting verification
+2026-12-22 09:03:51 ℹ [INFO] Verified High to low price sorting: 49.99, 29.99, 15.99, 15.99, 9.99, 7.99
+2026-12-22 09:03:54 ℹ [INFO] Starting  add single product for verification
+2026-12-22 09:03:54 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 09:03:54 ℹ [INFO] Verified Sauce Labs Backpack increased cart badge count to 1
+2026-12-22 09:03:55 ℹ [INFO] Starting add multiple products verification: Sauce Labs Backpack, Sauce Labs Bike Light, Sauce Labs Onesie
+2026-12-22 09:03:55 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 09:03:55 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 09:03:55 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-22 09:03:55 ℹ [INFO] Verified cart badge count increased to 3
+2026-12-22 09:03:56 ℹ [INFO] Starting remove products from inventory
+2026-12-22 09:03:56 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 09:03:56 ℹ [INFO] Removed product from inventory: Sauce Labs Backpack
+2026-12-22 09:03:56 ℹ [INFO] Verified removing Sauce Labs Backpack returned cart badge from 1 to 0
+2026-12-22 09:03:59 ℹ [INFO] Starting page detail verification
+2026-12-22 09:03:59 ℹ [INFO] Starting detailed Sauce Labs Bike Light verification
+2026-12-22 09:03:59 ℹ [INFO] Verified Sauce Labs Backpack product details page
+2026-12-22 09:03:59 ℹ [INFO] Verified Sauce Labs Bike Light name, description, price, and Add to cart button
+2026-12-22 09:04:01 ℹ [INFO] Starting cart scenario with 3 products
+2026-12-22 09:04:01 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 09:04:01 ℹ [INFO] Added product to cart: Sauce Labs Bolt T-Shirt
+2026-12-22 09:04:01 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-22 09:04:01 ℹ [INFO] Verified cart badge count: 3
+2026-12-22 09:04:01 ℹ [INFO] Opened the shopping cart
+2026-12-22 09:04:01 ℹ [INFO] Verified cart contents: Sauce Labs Backpack, Sauce Labs Bolt T-Shirt, Sauce Labs Onesie
+2026-12-22 09:04:01 ℹ [INFO] Starting price verification for Sauce Labs Backpack
+2026-12-22 09:04:01 ℹ [INFO] Verified Sauce Labs Backpack displays price $29.99
+2026-12-22 09:04:04 ℹ [INFO] Starting price verification for Sauce Labs Bolt T-Shirt
+2026-12-22 09:04:04 ℹ [INFO] Verified Sauce Labs Bolt T-Shirt displays price $15.99
+2026-12-22 09:04:05 ℹ [INFO] Starting price verification for Sauce Labs Bike Light
+2026-12-22 09:04:05 ℹ [INFO] Verified Sauce Labs Bike Light displays price $9.99
+2026-12-22 09:04:06 ℹ [INFO] Starting price verification for Sauce Labs Fleece Jacket
+2026-12-22 09:04:06 ℹ [INFO] Verified Sauce Labs Fleece Jacket displays price $49.99
+2026-12-22 09:04:07 ℹ [INFO] Starting price verification for Sauce Labs Onesie
+2026-12-22 09:04:07 ℹ [INFO] Verified Sauce Labs Onesie displays price $7.99
+2026-12-22 09:04:09 ℹ [INFO] Starting price verification for Test.allTheThings() T-Shirt (Red)
+2026-12-22 09:04:09 ℹ [INFO] Verified Test.allTheThings() T-Shirt (Red) displays price $15.99
+2026-12-22 09:04:09 ℹ [INFO] Starting reset app state verification
+2026-12-22 09:04:09 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 09:04:10 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 09:04:11 ℹ [INFO] Verified reset app state cleared the cart badge
+2026-12-22 09:04:22 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 09:04:24 ℹ [INFO] Verified expected login error for lockedOut
+2026-12-22 09:04:26 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 09:04:28 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-22 09:04:28 ℹ [INFO] Submitted Invalid credentials
+2026-12-22 09:04:28 ℹ [INFO] Verified error message: Epic sadface: Username and password do not match any user in this service
+2026-12-22 09:04:29 ℹ [INFO] Open login page url() {
+        return this._mainFrame.url();
+      }
+2026-12-22 09:04:29 ℹ [INFO] Submitted credential for users: standard_user
+2026-12-22 09:04:29 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 09:04:32 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html

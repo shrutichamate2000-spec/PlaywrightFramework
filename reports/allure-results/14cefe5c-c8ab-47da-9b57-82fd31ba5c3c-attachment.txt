@@ -1,0 +1,13 @@
+Total row: 11
+2 - Rahul Shetty
+                            Selenium Webdriver with Java Basics + Advanced + Interview Guide
+                            30
+3 - Rahul Shetty
+                            Learn SQL in Practical + Database Testing from Scratch
+                            25
+4 - Rahul Shetty
+                            Appium (Selenium) - Mobile Automation Testing from Scratch
+                            30
+5 - Rahul Shetty
+                            WebSecurity Testing for Beginners-QA knowledge to next level
+                            20

@@ -1,0 +1,4 @@
+2026-12-22 09:04:09 ℹ [INFO] Starting reset app state verification
+2026-12-22 09:04:09 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 09:04:10 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 09:04:11 ℹ [INFO] Verified reset app state cleared the cart badge

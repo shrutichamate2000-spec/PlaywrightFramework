@@ -1,0 +1,3 @@
+2026-12-22 09:03:28 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 09:03:28 ℹ [INFO] Opened the shopping cart
+2026-12-22 09:03:28 ℹ [INFO] Removing item from cart: Sauce Labs Backpack

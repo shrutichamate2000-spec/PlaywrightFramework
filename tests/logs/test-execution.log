@@ -1,0 +1,11 @@
+2026-12-17 19:37:22 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-17 19:37:22 ℹ [INFO] Submitted Invalid credentials
+2026-12-17 19:37:22 ℹ [INFO] Verified error message: Epic sadface: Username and password do not match any user in this service
+2026-12-17 19:44:23 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-17 19:44:23 ℹ [INFO] Submitted Invalid credentials
+2026-12-17 19:44:23 ℹ [INFO] Verified error message: Epic sadface: Username and password do not match any user in this service
+2026-12-17 19:44:24 ℹ [INFO] Open login page url() {
+        return this._mainFrame.url();
+      }
+2026-12-17 19:44:24 ℹ [INFO] Submitted credential for users: standard_user
+2026-12-17 19:44:24 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
